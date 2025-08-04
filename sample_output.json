@@ -1,0 +1,21 @@
+{
+    "successful_records": 7,
+    "rejected_records": 3,
+    "validation_errors": [
+        {
+            "row": 3,
+            "field": "age",
+            "error": "Age must be between 0 and 120"
+        },
+        {
+            "row": 8,
+            "field": "email",
+            "error": "user with this email already exists."
+        },
+        {
+            "row": 10,
+            "field": "name",
+            "error": "This field may not be blank."
+        }
+    ]
+}
